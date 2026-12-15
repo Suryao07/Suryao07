@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Suryao07/Suryao07/main/banner.png" width="100%" alt="Surya Pratap Singh — Cybersecurity Enthusiast | Web Security | Aspiring Red Teamer"/>
+<img src="https://raw.githubusercontent.com/Suryao07/Suryao07/main/banner.png" width="100%" alt="Surya Pratap Singh — Cyber Security Student | Web & Network Security"/>
 
 </div>
 
@@ -8,7 +8,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=700&color=4F8EF7&center=true&vCenter=true&width=700&lines=%24+whoami+%E2%86%92+Surya+Pratap+Singh;%24+role+%E2%86%92+Aspiring+Penetration+Tester;%24+focus+%E2%86%92+Web+Security+%7C+Red+Team+%7C+CTF;%24+location+%E2%86%92+India+%F0%9F%87%AE%F0%9F%87%B3;%24+status+%E2%86%92+%F0%9F%9F%A2+Open+to+Opportunities)](https://surya0x.technoleg.in)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=700&color=4F8EF7&center=true&vCenter=true&width=700&lines=%24+whoami+%E2%86%92+Surya+Pratap+Singh;%24+role+%E2%86%92+Cyber+Security+Student;%24+focus+%E2%86%92+Web+%26+Network+Security+%7C+CTF;%24+location+%E2%86%92+India+%F0%9F%87%AE%F0%9F%87%B3;%24+status+%E2%86%92+%F0%9F%9F%A2+Open+to+Opportunities)](https://surya0x.technoleg.in)
 
 <br/>
 
@@ -16,7 +16,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-surya0x-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/surya0x/)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-suryao07-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/suryao07)
 [![GitHub](https://img.shields.io/badge/GitHub-Suryao07-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Suryao07)
-[![Twitter](https://img.shields.io/badge/Twitter-suryapratap__o07-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/suryapratap_o07)
+[![Twitter](https://img.shields.io/badge/Twitter-suryapratap_o07-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/suryapratap_o07)
 [![Email](https://img.shields.io/badge/Email-suryapratap.contact@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:suryapratap.contact@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=suryao07&style=flat-square&color=4F8EF7&label=PROFILE+VIEWS)
@@ -28,30 +28,28 @@
 
 ## 〔 $ cat /etc/surya/profile 〕
 
-<img align="right" src="https://raw.githubusercontent.com/Suryao07/Suryao07/main/edited.jpg" width="200" style="border-radius:12px; margin-left:20px;" alt="Surya Pratap Singh"/>
+<img align="right" src="https://raw.githubusercontent.com/Suryao07/Suryao07/main/edited.jpg" width="200" alt="Surya Pratap Singh"/>
 
-```bash
-╔══════════════════════════════════════════════════════════╗
-║                                                          ║
-║   Name     :  Surya Pratap Singh                         ║
-║   Alias    :  suryao07 | 0x7 | ADEPT                    ║
-║   Degree   :  B.Tech CSE — Cyber Security                ║
-║   College  :  Bharath Institute of Higher Education      ║
-║                                                          ║
-║   Focus    :  Web App Pentesting                         ║
-║               Network Reconnaissance                     ║
-║               CTF Competitions                           ║
-║               Security Automation                        ║
-║                                                          ║
-║   Dream    :  Red Team Operator                          ║
-║   Tagline  :  "I don't break things. I find              ║
-║                out how they were already broken."        ║
-║                                                          ║
-║   Status   :  [■■■■■■■■■■] ONLINE — Open to Opportunities║
-╚══════════════════════════════════════════════════════════╝
-````
+```text
+Name     : Surya Pratap Singh
+Alias    : suryao07
+Role     : Cyber Security Student
+Degree   : B.Tech CSE — Cyber Security (2023–2027)
+College  : Bharath Institute of Higher Education and Research
+Location : Chennai, Tamil Nadu, India
+CGPA     : 8.03/10
+
+Focus    : Web & API Security | Network Security
+           OSINT | Security Automation | CTFs
+Learning : Active Directory Security
+Research : Post-Quantum Secure Communication
+Goal     : Penetration Testing / Red Team
+Status   : ONLINE — Open to Internship Opportunities
+```
 
 <br clear="right"/>
+
+I am a cybersecurity undergraduate with hands-on practice in security labs, CTF competitions, vulnerability assessment and reconnaissance tool development. I hold CEH v13 and ISC2 CC credentials and am seeking a penetration testing internship.
 
 ---
 
@@ -62,51 +60,53 @@
 <table>
 <tr>
 <td align="center" width="200">
-<img src="https://img.icons8.com/color/48/000000/trophy.png" width="40"/><br/>
-<b style="font-size:28px; color:#4F8EF7">Top 5%</b><br/>
-<sub>TryHackMe Global Rank</sub>
+<img src="https://img.icons8.com/color/48/000000/trophy.png" width="40" alt=""/><br/>
+<b>TryHackMe</b><br/>
+<sub>Progress card below</sub>
 </td>
 <td align="center" width="200">
-<img src="https://img.icons8.com/emoji/48/000000/fire.png" width="40"/><br/>
-<b style="font-size:28px; color:#4F8EF7">141</b><br/>
-<sub>Day Streak</sub>
+<img src="https://img.icons8.com/color/48/000000/medal.png" width="40" alt=""/><br/>
+<b>8.03 / 10</b><br/>
+<sub>Academic CGPA</sub>
 </td>
 <td align="center" width="200">
-<img src="https://img.icons8.com/color/48/000000/door.png" width="40"/><br/>
-<b style="font-size:28px; color:#4F8EF7">89</b><br/>
-<sub>Rooms Completed</sub>
+<img src="https://img.icons8.com/color/48/000000/certificate.png" width="40" alt=""/><br/>
+<b>2</b><br/>
+<sub>Professional Certifications</sub>
 </td>
 <td align="center" width="200">
-<img src="https://img.icons8.com/color/48/000000/medal.png" width="40"/><br/>
-<b style="font-size:28px; color:#4F8EF7">13</b><br/>
-<sub>THM Badges</sub>
+<img src="https://img.icons8.com/color/48/000000/door.png" width="40" alt=""/><br/>
+<b>2027</b><br/>
+<sub>Expected Graduation</sub>
 </td>
 </tr>
 <tr>
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/flag.png" width="40"/><br/>
-<b style="font-size:28px; color:#4F8EF7">4+</b><br/>
-<sub>CTF Competitions</sub>
+<td align="center" width="200">
+<img src="https://img.icons8.com/color/48/000000/flag.png" width="40" alt=""/><br/>
+<b>4+</b><br/>
+<sub>CTF Events / Competitions</sub>
 </td>
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/certificate.png" width="40"/><br/>
-<b style="font-size:28px; color:#4F8EF7">5+</b><br/>
-<sub>Certifications</sub>
+<td align="center" width="200">
+<img src="https://img.icons8.com/color/48/000000/certificate.png" width="40" alt=""/><br/>
+<b>8</b><br/>
+<sub>Credentials & Training</sub>
 </td>
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/source-code.png" width="40"/><br/>
-<b style="font-size:28px; color:#4F8EF7">3+</b><br/>
-<sub>Security Projects</sub>
+<td align="center" width="200">
+<img src="https://img.icons8.com/color/48/000000/source-code.png" width="40" alt=""/><br/>
+<b>4</b><br/>
+<sub>Projects Showcased</sub>
 </td>
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/shield.png" width="40"/><br/>
-<b style="font-size:28px; color:#4F8EF7">CEH</b><br/>
-<sub>Training</sub>
+<td align="center" width="200">
+<img src="https://img.icons8.com/color/48/000000/shield.png" width="40" alt=""/><br/>
+<b>10 weeks</b><br/>
+<sub>Internship Training</sub>
 </td>
 </tr>
 </table>
 
 </div>
+
+<sub>Academic and credential details are maintained manually. The TryHackMe card below displays the last available snapshot.</sub>
 
 ---
 
@@ -114,11 +114,11 @@
 
 <div align="center">
 
-[![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/suryao07.png)](https://tryhackme.com/p/suryao07)
+[![TryHackMe progress — last available snapshot](./profile/tryhackme.svg)](https://tryhackme.com/p/suryao07)
 
-<br/>
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-View_Live_Profile-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/suryao07)
 
-> **Rank:** `[0x7][ADEPT]`  |  **Global:** Top 5%  |  **Streak:** 🔥 137 days  |  **Rooms:** 89  |  **Badges:** 13
+<sub>Daily refresh attempted when public data is available. The card retains the last successful snapshot if a refresh fails. A dash indicates unavailable data.</sub>
 
 </div>
 
@@ -136,6 +136,11 @@
 ![Vuln Assessment](https://img.shields.io/badge/Vulnerability_Assessment-0a0f2e?style=for-the-badge&logoColor=4F8EF7&logo=bugcrowd)
 ![Cryptography](https://img.shields.io/badge/Cryptography-0a0f2e?style=for-the-badge&logoColor=4F8EF7&logo=keybase)
 ![CTF](https://img.shields.io/badge/CTF_Problem_Solving-0a0f2e?style=for-the-badge&logoColor=4F8EF7&logo=hackthebox)
+![API Security](https://img.shields.io/badge/API_Security-0a0f2e?style=for-the-badge&logoColor=4F8EF7)
+![OWASP Top 10](https://img.shields.io/badge/OWASP_Top_10-0a0f2e?style=for-the-badge&logoColor=4F8EF7)
+![OSINT](https://img.shields.io/badge/OSINT-0a0f2e?style=for-the-badge&logoColor=4F8EF7)
+![Vulnerability Reporting](https://img.shields.io/badge/Vulnerability_Reporting-0a0f2e?style=for-the-badge&logoColor=4F8EF7)
+![Security Automation](https://img.shields.io/badge/Security_Automation-0a0f2e?style=for-the-badge&logoColor=4F8EF7)
 
 </div>
 
@@ -145,21 +150,25 @@
 
 <div align="center">
 
-| Category                 | Tools                                                                                    |
-| :----------------------- | :--------------------------------------------------------------------------------------- |
-| 🌐 **Web Testing**       | Burp Suite · OWASP ZAP · SQLMap · Nikto                                                  |
-| 🔎 **Recon & OSINT**     | Nmap · Gobuster · theHarvester · DNSRecon · Whois · Netdiscover · Enum4linux · Dirbuster |
-| 💥 **Exploitation**      | Metasploit · Searchsploit                                                                |
-| 🔑 **Password Attacks**  | Hydra · John the Ripper · Hashcat                                                        |
-| 📡 **Network Analysis**  | Wireshark · Tcpdump · Netcat                                                             |
-| 📶 **Wireless Security** | Aircrack-ng · WiFite · Bettercap                                                         |
-| 🐧 **Environment**       | Kali Linux · Linux CLI                                                                   |
+| Category | Tools and technologies |
+| :-- | :-- |
+| 🌐 **Web & API Testing** | Burp Suite · OWASP ZAP · sqlmap · Nikto · Postman |
+| 🔎 **Recon & OSINT** | Nmap · Gobuster · ffuf · Wfuzz · theHarvester · DNSRecon · WHOIS/RDAP · Shodan · crt.sh · Netdiscover · Enum4linux · DirBuster |
+| 🛡️ **Vulnerability Assessment** | Nessus · Nuclei · OpenVAS |
+| 💥 **Security Testing Frameworks** | Metasploit · SearchSploit |
+| 🔑 **Password Auditing** | Hashcat · John the Ripper · Hydra |
+| 📡 **Network Analysis** | Wireshark · tcpdump · Netcat |
+| 📶 **Wireless Security** | Aircrack-ng · Wifite · Bettercap |
+| 🖥️ **Active Directory (learning)** | BloodHound · SharpHound · AD fundamentals |
+| 🐧 **Lab Environments** | Kali Linux · Ubuntu · Windows · VirtualBox · Linux CLI |
+
+Tools listed reflect a mix of hands-on practice and ongoing learning, not professional mastery of every tool. All security testing is limited to authorized environments.
 
 </div>
 
 ---
 
-### 💻 Programming Languages
+### 💻 Programming, Scripting & Technologies
 
 <div align="center">
 
@@ -172,6 +181,12 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0a0f2e?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-0a0f2e?style=for-the-badge&logo=jsonwebtokens)
+![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-0a0f2e?style=for-the-badge)
 
 </div>
 
@@ -179,72 +194,70 @@
 
 ## 〔 $ git log --oneline --projects 〕
 
-<div align="center">
+### 🔭 RECONX — Automated Web Reconnaissance Platform (2026)
 
-<a href="https://github.com/Suryao07/DomainScanner">
-<img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Suryao07&repo=DomainScanner&theme=tokyonight&hide_border=true&bg_color=0a0f2e&title_color=4F8EF7&icon_color=4F8EF7&text_color=ffffff" />
-</a>
-<a href="https://github.com/Suryao07/EmailScrapper">
-<img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Suryao07&repo=EmailScrapper&theme=tokyonight&hide_border=true&bg_color=0a0f2e&title_color=4F8EF7&icon_color=4F8EF7&text_color=ffffff" />
-</a>
+Academic team project integrating eight reconnaissance modules: target validation, DNS enumeration, WHOIS/RDAP, IP discovery, subdomain enumeration, port and service scanning, HTTP/HTTPS and technology analysis, and endpoint discovery. Includes passive/active workflows, authentication, structured result storage, dashboard visualization, and PDF reporting. Tested through multiple scans and evaluated module outputs.
 
-<br/><br/>
+**Stack:** Java · Spring Boot · MySQL · Flyway · JavaScript · REST APIs
 
-<a href="https://github.com/Suryao07/Ceaser-chiper-">
-<img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Suryao07&repo=Ceaser-chiper-&theme=tokyonight&hide_border=true&bg_color=0a0f2e&title_color=4F8EF7&icon_color=4F8EF7&text_color=ffffff" />
-</a>
+[View my project portfolio](https://surya0x.technoleg.in)
 
-</div>
+### Other projects
 
-<br/>
+| Project | Description |
+| :-- | :-- |
+| [DomainScanner](https://github.com/Suryao07/DomainScanner) | Python-based subdomain enumeration and directory discovery, with HTTP response status analysis. |
+| [EmailScrapper](https://github.com/Suryao07/EmailScrapper) | Python email extraction from text files and web pages using pattern matching. |
+| [Caesar Cipher](https://github.com/Suryao07/Ceaser-chiper-) | Educational Python implementation of a classical substitution cipher. |
 
-> 🔭 **DomainScanner** — Fast multi-threaded Python subdomain scanner built for ethical hacking recon. Smart input parsing + flexible wordlists + HTTP response analysis.
->
-> 📧 **EmailScrapper** — OSINT automation tool. Extracts email addresses from text files & web pages using pattern matching for rapid data collection.
->
-> 🔐 **Caesar Cipher** — Classical cryptography implementation in Python. A stepping stone into understanding modern encryption algorithms.
+---
+
+## 〔 $ cat /research/current.md 〕
+
+**Post-Quantum Secure Communication — ongoing research**
+
+Exploring a hybrid cryptographic design using AES-256 for symmetric encryption and ML-KEM (the Kyber-derived key encapsulation standard, FIPS 203) for establishing shared secrets. The research focuses on evaluating security properties and performance in controlled test scenarios. This is an ongoing project, not a claim of published results.
 
 ---
 
 ## 〔 $ cat /var/log/ctf_history.log 〕
 
-```
-╔══════════════════════════════════════════════════════════════════╗
-║  CTF COMPETITION HISTORY                                         ║
-╠══════════════════════════════════════════════════════════════════╣
-║                                                                  ║
-║  [✓] PicoCTF                                                     ║
-║      Platform: picoctf.org                                       ║
-║      Category: Web · Forensics · Crypto · Reverse Engineering    ║
-║                                                                  ║
-║  [✓] 24-Hour CTF — Prathyusha Engineering College                ║
-║      Duration: 24 hrs  |  Format: Jeopardy                       ║
-║                                                                  ║
-║  [✓] 12-Hour CTF — KCG College of Technology, Chennai            ║
-║      Duration: 12 hrs  |  Format: Jeopardy                       ║
-║                                                                  ║
-║  [✓] 12-Hour CTF — Vel Tech University, Chennai Avadi            ║
-║      Duration: 12 hrs  |  Format: Jeopardy                       ║
-║                                                                  ║
-╚══════════════════════════════════════════════════════════════════╝
+```text
+CTF PARTICIPATION — not competition wins
+
+[✓] PicoCTF — practice platform
+[✓] Prathyusha Engineering College — 24-hour CTF
+[✓] KCG College of Technology — 12-hour CTF
+[✓] Vel Tech University — 12-hour CTF
+[✓] TCS HackQuest 2026 — participation
+
+Focus: Web exploitation · Cryptography · OSINT
+Team leadership: Led a four-member CTF team
 ```
 
 ---
 
 ## 〔 $ cat certifications.pem 〕
 
-```
-┌─────────────────────────────────────────────────────────────────┐
-│  VERIFIED CREDENTIALS                                            │
-├──────────────────────────────────┬──────────────────────────────┤
-│  Web Exploit Hunting & Bug Bounty│  EdSkill Academy             │
-│  CEH Training                    │  Internshala · Scholverse     │
-│  Pre Security Certificate        │  TryHackMe                    │
-│  Foundations of Cybersecurity    │  Google · Coursera            │
-│  Advanced Python Diploma         │  Programming & Automation     │
-└──────────────────────────────────┴──────────────────────────────┘
-   ↳ Verify via LinkedIn: linkedin.com/in/surya0x
-```
+### Professional certifications
+
+| Credential | Issuer | Date |
+| :-- | :-- | :-- |
+| Certified Ethical Hacker (CEH v13) | EC-Council | Aug 2026 |
+| Certified in Cybersecurity (CC) | ISC2 | Jul 2026 |
+
+### Additional credentials and training
+
+| Credential | Issuer |
+| :-- | :-- |
+| Web Exploit Hunting & Bug Bounty — Internship Certificate | EdSkill Academy |
+| Pre-Security Certificate | TryHackMe |
+| Ethical Hacking with AI — Certificate of Training | Internshala |
+| Zero Trust Cloud Security — Certificate of Training | Internshala |
+| Foundations of Cybersecurity | Google via Coursera |
+| Advanced Diploma in Python Programming | CSC |
+
+[View LinkedIn for credential details](https://www.linkedin.com/in/surya0x/)
 
 ---
 
@@ -252,22 +265,17 @@
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=suryao07&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0a0f2e&title_color=4F8EF7&icon_color=4F8EF7&text_color=ffffff&ring_color=4F8EF7"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suryao07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0f2e&title_color=4F8EF7&text_color=ffffff"/>
+<!-- Generated daily by .github/workflows/profile-stats.yml; run the workflow before publishing this README. -->
+<img height="180" src="./profile/stats.svg" alt="GitHub activity statistics"/>
+<img height="180" src="./profile/top-langs.svg" alt="Languages used in public repositories"/>
+
+<br/>
+
+[![GitHub contributions](https://img.shields.io/badge/GitHub-View_Contribution_History-181717?style=for-the-badge&logo=github)](https://github.com/Suryao07#year-list-container)
 
 </div>
 
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=suryao07&theme=tokyonight&hide_border=true&background=0a0f2e&ring=4F8EF7&fire=4F8EF7&currStreakLabel=4F8EF7&sideLabels=ffffff&dates=aaaaaa)](https://github.com/Suryao07)
-
-</div>
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=suryao07&bg_color=0a0f2e&color=4F8EF7&line=4F8EF7&point=ffffff&area=true&hide_border=true)](https://github.com/Suryao07)
-
-</div>
+<sub>Cards are refreshed by GitHub Actions; language usage does not measure proficiency.</sub>
 
 ---
 
@@ -275,14 +283,14 @@
 
 ```python
 #!/usr/bin/env python3
-# surya_status.py — live feed
+# surya_status.py — current interests (profile snapshot)
 
 status = {
-    "learning"    : "Advanced Web Application Penetration Testing",
-    "practicing"  : "TryHackMe rooms · CTF challenges · Bug Hunting",
-    "building"    : "Python-based cybersecurity automation tools",
-    "exploring"   : "Red Team techniques · OSINT · Post-Exploitation",
-    "seeking"     : "Internship / Entry-level role in Pentesting / Red Team",
+    "learning"    : "Web and API Security · Active Directory fundamentals",
+    "practicing"  : "TryHackMe labs · CTF challenges · Authorized security testing",
+    "building"    : "RECONX · Python-based security automation tools",
+    "exploring"   : "OSINT · Network Security · Post-Quantum Cryptography",
+    "seeking"     : "Penetration Testing Internship",
     "open_to"     : ["CTF Teams", "Collabs", "Security Research", "Open Source"],
 }
 
@@ -303,7 +311,7 @@ print(f"Reach out → suryapratap.contact@gmail.com")
 |  🐙 | GitHub    | [github.com/Suryao07](https://github.com/Suryao07)                    |
 |  🎮 | TryHackMe | [tryhackme.com/p/suryao07](https://tryhackme.com/p/suryao07)          |
 |  🐦 | Twitter   | [@suryapratap_o07](https://twitter.com/suryapratap_o07)               |
-|  💬 | Discord   | [Surya_o07](https://discord.gg/Surya_o07)                             |
+|  💬 | Discord   | `Surya_o07`                             |
 |  📧 | Email     | [suryapratap.contact@gmail.com](mailto:suryapratap.contact@gmail.com) |
 
 <br/>
@@ -312,7 +320,11 @@ print(f"Reach out → suryapratap.contact@gmail.com")
 
 <br/>
 
-![Snake animation](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/snake.svg"/>
+  <img alt="Suryao07 contribution snake" src="./profile/snake.svg"/>
+</picture>
 
 <br/>
 
