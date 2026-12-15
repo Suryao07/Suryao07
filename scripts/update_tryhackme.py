@@ -3,8 +3,10 @@ import argparse
 import datetime as dt
 import json
 import math
+import time
 from pathlib import Path
 from html import escape
+from email.utils import parsedate_to_datetime
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 
@@ -12,6 +14,8 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / 'profile' / 'tryhackme.svg'
 USERNAME = 'suryao07'
 URL = 'https://tryhackme.com/api/v2/public-profile?username=suryao07'
+RETRY_ATTEMPTS = 3
+MAX_RETRY_AFTER = 60
 
 
 def number(value):
@@ -27,14 +31,44 @@ def count(value):
     return value if value is not None and value == int(value) else None
 
 
+def retry_delay(error, attempt):
+    retry_after = error.headers.get('Retry-After') if error.headers else None
+    if retry_after:
+        try:
+            delay = float(retry_after)
+        except ValueError:
+            try:
+                retry_time = parsedate_to_datetime(retry_after)
+                if retry_time.tzinfo is None:
+                    retry_time = retry_time.replace(tzinfo=dt.timezone.utc)
+                delay = (retry_time - dt.datetime.now(dt.timezone.utc)).total_seconds()
+            except (TypeError, ValueError, OverflowError):
+                delay = 2 ** attempt
+        if delay > MAX_RETRY_AFTER:
+            return None
+        return max(0, delay)
+    return 2 ** attempt
+
+
 def fetch():
-    # One ordinary public request. No authentication, CAPTCHA handling, proxies,
-    # or browser impersonation. A denied request is treated as a failure.
+    # Bounded retries remain ordinary public requests, without authentication,
+    # CAPTCHA handling, proxies, or browser impersonation.
     req = Request(URL, headers={'Accept': 'application/json', 'User-Agent': 'SuryaProfileStats/1.0'})
-    with urlopen(req, timeout=20) as res:
-        if res.headers.get_content_type() != 'application/json':
-            raise ValueError('Public endpoint did not return JSON')
-        payload = json.loads(res.read(1_000_001))
+    for attempt in range(RETRY_ATTEMPTS):
+        try:
+            with urlopen(req, timeout=20) as res:
+                if res.headers.get_content_type() != 'application/json':
+                    raise ValueError('Public endpoint did not return JSON')
+                payload = json.loads(res.read(1_000_001))
+            break
+        except HTTPError as error:
+            if error.code != 429 or attempt == RETRY_ATTEMPTS - 1:
+                raise
+            delay = retry_delay(error, attempt)
+            if delay is None:
+                raise
+            error.close()
+            time.sleep(delay)
     if not isinstance(payload, dict) or payload.get('status') != 'success' or not isinstance(payload.get('data'), dict):
         raise ValueError('Unexpected public profile response')
     data = payload['data']
